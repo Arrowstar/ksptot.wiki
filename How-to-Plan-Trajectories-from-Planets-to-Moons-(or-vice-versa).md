@@ -1,6 +1,6 @@
 This tutorial will introduce you to the Rendezvous Maneuver Sequencer (RMS), which will help you send your vessel from orbit around one body into orbit around another within the same planetary system. This would apply if you're going from Kerbin to Minmus, or Minmus to Mun, or Kerbin to Mun, or Duna to Ike, etc etc.
 
-This tutorial assumes you already have a craft in orbit. It will not discuss anything like optimal initial orbits, because it doesn't matter what orbit your craft is in for these steps to work. Your initial orbit will affect things like travel time and fuel use, but it will not affect the steps in this tutorial, so they are left as an exercise for the reader (or for another tutorial).
+This tutorial assumes you already have a craft in orbit. It will not discuss anything like optimal initial orbits, because it doesn't matter what orbit your craft is in for these steps to work. Your initial orbit will affect things like travel time and fuel use, but it will not affect the steps in this tutorial, so it is left as an exercise for the reader (or for another tutorial).
 
 1) Open Mission Architect, open the default state for editing and import you craft orbit from KSP or SFS file. 
 
