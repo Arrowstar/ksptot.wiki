@@ -20,18 +20,18 @@ But you can also take this further and plot out some pretty awesome graphs - lik
 
 Want to know exactly where in its orbit Duna will be on y3 d156? Mission Architect can tell you that, if you simply treat Duna as a vessel for it to plot around the sun:
 
-1 Make sure Mission Architect is closed
-2 Open the Rendezvous Maneuver Sequencer from the KSPTOT->Tools->Maneuver Planning menu
-3 Change "Orbiting About" to the parent of the body you want to plot (in this case the Sun for Duna)
-4 Select your body from the drop-down box under Initial Orbit Info
-5 Right-click and select Copy Orbit to Clipboard
-6 Close RMS and go to your KSPTOT install folder and open bodies.ini
-7 Delete the entire entry for Duna and Save As bodies_edited.ini
-8 Goto KSPTOT->File-Load Bodies from File and select bodies_edited.ini
-9 Open Mission Architect, open the Initial State, right-click and select Paste Orbit from Clipboard
-10 Ensure that the drop-down box under Orbit correctly contains the parent body (Sun, in this case for Duna)
-11 Save the event and create a Coast event
-12 Select "Go to UT" from the drop-down and right-click the text value box to enter in a date/time
-13 Save the Coast event for y3 d156
+1. Make sure Mission Architect is closed
+2. Open the Rendezvous Maneuver Sequencer from the KSPTOT->Tools->Maneuver Planning menu
+3. Change "Orbiting About" to the parent of the body you want to plot (in this case the Sun for Duna)
+4. Select your body from the drop-down box under Initial Orbit Info
+5. Right-click and select Copy Orbit to Clipboard
+6. Close RMS and go to your KSPTOT install folder and open bodies.ini
+7. Delete the entire entry for Duna and Save As bodies_edited.ini
+8. Goto KSPTOT->File-Load Bodies from File and select bodies_edited.ini
+9. Open Mission Architect, open the Initial State, right-click and select Paste Orbit from Clipboard
+10. Ensure that the drop-down box under Orbit correctly contains the parent body (Sun, in this case for Duna)
+11. Save the event and create a Coast event
+12. Select "Go to UT" from the drop-down and right-click the text value box to enter in a date/time
+13. Save the Coast event for y3 d156
 
 You now have not only the current position of Duna, but through the Graphical Analysis tool you can also find its relative distance/speed to any other body in the Kerbol system, for starters. Note that by deleting Duna you prevented Mission Architect from thinking you were impacting the center of Duna, and even after you restore the proper bodies.ini file the Mission Architect save file will still remember that Duna has been deleted.
