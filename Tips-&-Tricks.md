@@ -53,3 +53,7 @@ If you select the Rotation tool, right-click and choose the "Go to X-Y view" pre
 If you have a Legend box displayed, you can click the currently-selected tool to _unselect it_ and then double-click on the names of the data lines to edit them. Or drag the box to a new location (same for Colorbars).
 
 Yes, you can indeed save and load the figures that you create.
+
+## Changing Orbit Line Colors
+
+If there is a particular sequence in your mission you would like to save as an image to show to others and are annoyed by the low-contrast colors of some of the orbital lines (I'm looking at you, Cyan and Yellow) making them difficult to see, simply add 0 second Delta Time coast events into your mission prior to the lines you want to change. Each event will not change anything about your mission plan other than to add a new event, which will re-arrange the order the colors are drawn for the plot lines. Add as many as needed where needed to get the color combo you want.
