@@ -38,7 +38,7 @@ This image doesn't seem all that significant until you realize I'm showing the a
 
 You might think this is a composite of two images, one showing the planets at their starting position and a second showing them positioned a week later. Actually Mission Architect does this on its own when you insert a Coast event - it shows you body positions at the start and end of the event. I simply made the mission craft's orbit inside the sun so it wouldn't show up in the figure. Then I used the Recolor tool in Paint.NET to color the orbital lines between the body positions. Distances traveled were computed via the Graphical Analysis tool using the [planet plotting tip](https://github.com/Arrowstar/ksptot/wiki/Tips-&-Tricks).
 
-![](http://i.imgur.com/8XOQWys.png)
+![](http://i.imgur.com/pmqVj2o.png)
 
 Using the same planet-plotting technique I created this infographic. Each line color was a separate Coast to UT event that allowed me to differentiate between milestones. The only noteworthy thing about the whole image is the fact that it's black. KSPTOT can't yet create a black background for its trajectory figures in the same way it can for its graph plots. For better contrast and to remove the grid I colored the background black and re-did the line hues. To create the relative motions of the remaining outer planets I plotted their orbits similar to the previous image to get their start/end positions, then resized the figure to be very small, traced it out in Paint.NET to have a thicker line and then recolored it along the change in motion.
 
