@@ -6,16 +6,6 @@ Mission Architect will give you the orbital period of your vessel's current init
 
 To get the full value for the orbital period, copy the True Anomaly of your current State event and add a True Anomaly Coast event immediately afterwards in which you paste the True Anomaly and set the Revs Prior to 1. Save the event then re-open it and change the event type to Delta Time - the text box will update and you'll have the number of seconds to complete one orbit out to 8 significant digits and easily copyable. You can paste it into one of the KSPTOT time fields to get the value of the orbital period in years, days, hh:mm:ss - note however that a value of 0 = 1y, 1d!
 
-## Multi-Plot Graphing
-
-A "feature" of the Graphical Analysis tool in Mission Architect is that, independent of the data being run by the tool, everything is output to the _same window_. So, if you open a mission file and tell MA to graph the craft's altitude over time, then leave the output window open, open another mission file and tell MA to graph that craft's altitude over time, a second line will appear on the graph. This also works for the same mission file data, for example if you want to see your ship's distance to Duna and Eve, first tell the Graphical Analysis tool to plot for Duna, then leave open the output window and change the Reference Celestial Body setting to Eve. A basic example would be to find out when your interplanetary craft has come close to its destination than its origin:
-
-![](http://i.imgur.com/VuFqMqk.png)
-
-But you can also take this further and plot out some pretty awesome graphs - like this one telling you exactly when contact will be lost with the last communications satellite around Kerbin your craft can see while speeding off towards Mun if its antenna ranges are 500km and 2.5Mm:
-
-![](http://i.imgur.com/1tVKFTv.png)
-
 ## Plotting the Planets/Moons
 
 Want to know exactly where in its orbit Duna will be on y3 d156? Mission Architect can tell you that, if you simply treat Duna as a vessel for it to plot around the sun:
