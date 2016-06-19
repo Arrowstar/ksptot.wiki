@@ -1,5 +1,11 @@
 There are plenty of things you can do with KSPTOT/Mission Architect and its accompanying suite of tools that you may not think off at first blush. Here are a collection of things I've discovered so far.
 
+## Multi-Flyby Maneuver Sequencer Date Ranges
+
+The MFMS will ask you for travel time range in days your spacecraft can spend transiting from one body to the next. MFMS does its best to auto-fill these values for you but it generally overestimates a lot to be safe. The greater the bounds the harder the genetic algorithm will have to work to find a suitable plot. A decent rule of thumb to setting these values is to use the Porkchop plotter in the main KSPTOT window to find the best transfer length from one body to another and then double that value for use as the maximum transit time. You can also halve or quarter that value to use as the minimum travel time.
+
+You may still want to massage these numbers to find results that work for the fly-by sequence you have in mind, and the more experience you gain with using the tool the better you will be at guesstimating what values will be best, but this should get you on the right track.
+
 ## High-Precision Orbital Period
 
 Mission Architect will give you the orbital period of your vessel's current initial and final state in the text box that pops up when you hover the cursor over either state info box. However this is only to 1-2 significant digits if the whole number is large, since there is a limited amount of space. Too big a number and you're looking at scientific notation.
