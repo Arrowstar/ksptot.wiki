@@ -32,7 +32,7 @@ Want to know exactly where in its orbit Duna will be on y3 d156? Mission Archite
 
 You now have not only the current position of Duna, but through the Graphical Analysis tool you can also find its relative distance/speed to any other body in the Kerbol system, for starters. Note that by deleting Duna you prevented Mission Architect from thinking you were impacting the center of Duna, and even after you restore the proper bodies.ini file the Mission Architect save file will still remember that Duna has been deleted.
 
-Couple this with the previous tip and you can find out things like exactly when and where planets/moons will line up for conjunctions/oppositions, eclipses, etc:
+Couple this with the [Graphing Techniques in Mission Architect](https://github.com/Arrowstar/ksptot/wiki/Graphing-Techniques-in-Mission-Architect) tutorial and you can find out things like exactly when and where planets/moons will line up for conjunctions/oppositions, eclipses, etc:
 
 ![](http://i.imgur.com/gxpKXDD.png)
 
