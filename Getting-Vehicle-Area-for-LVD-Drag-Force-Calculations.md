@@ -63,7 +63,7 @@ Now look to the right of the WxH readout at the bottom and you will see an Area 
 
 ![](https://i.imgur.com/zQLvpIg.png)
 
-What's the Drag Coefficient? Sorry, that's for another help article (but if you use [FAR](https://forum.kerbalspaceprogram.com/index.php?/topic/179445-14-16-ferram-aerospace-research-continued-v01597-lumley-120319/), you can see this value in real time during flight via the mod's status window).
+What's the Drag Coefficient? That is covered in [this article](https://github.com/Arrowstar/ksptot/wiki/Drag-Updates-for-Rocket-Launches).
 
 Now this rocket has several stages, like it will drop all 4 of those radial boosters shortly after launch, which will slim it down a good deal. Simply keep everything as-is in the VAB and just delete any parts that will be staged, then repeat the process above to create a new drag cutout. Another option would be to just simply take the current cutout and press `K` to enable the Color Picker, select the background color and then `B` to select the paintbrush (may want to adjust the size in the toolbar) and just paint out the parts so the selection size is smaller. It depends on how complex the rocket cutout is, and also whether or not you want a quick reference for each stage. Just be aware if you delete parts you _likely_ have to redo the entire cutout because the resulting screenshot size will change and that will throw off the scale of the 1m^2 box.
 
