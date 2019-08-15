@@ -1,4 +1,4 @@
-**This article is under construction throughout today and maybe into tomorrow**
+**This article is a Work in Progress that will be updated as necessary with additional experience**
 
 The purpose of this article is to define guidelines for updating drag profiles during rocket ascents in Launch Vehicle Designer. The drag properties in question are the values in this window:
 
@@ -14,11 +14,11 @@ It is important to understand the drag coefficient is a value calculated during 
 
 There is no one Cd value for your entire ascent. The Cd value will change throughout the climb and you must account for this.
 
-This article requires that you are using [Ferram Aerospace Research](https://forum.kerbalspaceprogram.com/index.php?/topic/179445-14-17-ferram-aerospace-research-continued-v015111-mach-230619/) so you can extract the Cd values from the game. You could also potentially calculate and log Cd yourself via [kOS](https://forum.kerbalspaceprogram.com/index.php?/topic/165628-173-kos-v1190-kos-scriptable-autopilot-system/) if using at least the v1.1.8.0 release that exposes the atmospheric data necessary. (How to do this is not yet covered in this article).
+This article requires that you are using [Ferram Aerospace Research](https://forum.kerbalspaceprogram.com/index.php?/topic/179445-14-17-ferram-aerospace-research-continued-v015111-mach-230619/) so you can extract the Cd values from the game. You could also potentially calculate and log Cd yourself via [kOS](https://forum.kerbalspaceprogram.com/index.php?/topic/165628-173-kos-v1190-kos-scriptable-autopilot-system/) using [this code](https://github.com/nuggreat/kOS-scripts/blob/master/logging_atm.ks).
 
 When using FAR, take video of the game screen during your ascent while the FAR window is open and displaying the flight data:
 
-img
+![](https://i.imgur.com/iw2dESN.png)
 
 You will then have to go back through and transcribe the Cd values into a spreadsheet. To minimize the workload and still get reasonable results, enter the Cd value for every second of your ascent. If you don't have the data output already, also transcribe the altitude that corresponds to the Cd value.
 
