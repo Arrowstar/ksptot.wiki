@@ -1,4 +1,7 @@
 WIP - 
+
+[KSPTOT 1.6 announcement](https://forum.kerbalspaceprogram.com/index.php?/topic/33568-winmaclinux-ksp-trajectory-optimization-tool-v167-lvd-kos-integration/&do=findComment&comment=3485527)
+
 Launch LVD
 
 Launch vehicle>Edit Initial State
