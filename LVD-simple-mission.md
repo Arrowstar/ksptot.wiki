@@ -13,7 +13,5 @@ Settings>Integration Settings>Max. Simulation Time. Insert a number in seconds t
 
 Double click the existing event under Insert sequential event. Rename it ejection burn. Bottom left Add Action>Add Impulsive Delta-V. Double click. Delta-V Frame>Orbit Frame. Set prograde to 5000, tick opt, limits (o,10000). Normal 0, opt, (-3000,3000).Radial 0,opt,(-3000,3000)
 
-Add a second even. Name it "leave Kerbin SOI". Set termination to 200000s. Don't tick opt.
-
 
 
